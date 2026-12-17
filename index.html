@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Decorstyle | Fábrica de persianas, cortinas y toldos en Puebla</title>
+<meta name="description" content="Fabricamos persianas, cortinas y toldos a la medida en Puebla. Mayoreo y menudeo, reparación, mantenimiento, lavado de persianas y tintorería de cortinas. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#F6F3EA">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Decorstyle">
+<meta property="og:title" content="Decorstyle | Fábrica de persianas, cortinas y toldos en Puebla">
+<meta property="og:description" content="Persianas, cortinas y toldos hechos a la medida en Puebla. Mayoreo y menudeo. Cotiza por WhatsApp.">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script>
+/* Estado JS + bloqueo de scroll durante el cargador (con liberación garantizada) */
+document.documentElement.className = 'js is-loading';
+setTimeout(function(){ document.documentElement.classList.remove('is-loading'); }, 3000);
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Decorstyle",
+      "description": "Fábrica de persianas, cortinas y toldos a la medida en Puebla. Mayoreo y menudeo, reparación, mantenimiento y lavado de persianas, tintorería de cortinas.",
+      "telephone": "+52 222 354 8198",
+      "image": "assets/logo.png",
+      "areaServed": "Puebla",
+      "address": { "@type": "PostalAddress", "addressLocality": "Puebla", "addressCountry": "MX" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Fabrican a la medida?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, fabricamos persianas, cortinas y toldos a la medida de tu espacio." } },
+        { "@type": "Question", "name": "¿Venden por mayoreo?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, vendemos por mayoreo y por menudeo." } },
+        { "@type": "Question", "name": "¿Reparan mis persianas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí: ofrecemos reparación, mantenimiento y lavado de persianas." } },
+        { "@type": "Question", "name": "¿Lavan cortinas?", "acceptedAnswer": { "@type": "Answer", "text": "Contamos con tintorería de cortinas." } },
+        { "@type": "Question", "name": "¿Cómo pido mi cotización?", "acceptedAnswer": { "@type": "Answer", "text": "Por WhatsApp o con el formulario de la página; dinos qué necesitas y tus medidas." } },
+        { "@type": "Question", "name": "¿Dónde están?", "acceptedAnswer": { "@type": "Answer", "text": "Somos de Puebla; escríbenos y te damos la ubicación." } }
+      ]
+    }
+  ]
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Iconos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.56 4.19 1.62 6.01L4 28l7.1-1.86a12.03 12.03 0 0 0 4.94 1.06h.01C22.68 27.2 28 21.8 28 15.17 28 8.4 22.68 3 16.04 3Zm0 21.9h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-4.21 1.1 1.13-4.1-.24-.38a9.95 9.95 0 0 1-1.53-5.3c0-5.5 4.5-9.97 10.03-9.97 5.52 0 10.02 4.47 10.02 9.97 0 5.5-4.5 10.3-9.72 10.3Zm5.5-7.45c-.3-.15-1.78-.88-2.05-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.52.07-.8.38-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.5.7.3 1.26.48 1.69.62.7.22 1.35.2 1.86.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35Z"/></symbol>
+</svg>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- Cargador -->
+<div class="loader" id="loader" role="status" aria-label="Cargando Decorstyle">
+  <div class="loader__center">
+    <img class="loader__logo" src="assets/logo.png" alt="Decorstyle, fábrica de persianas" width="220" height="147">
+    <div class="loader__bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="loader__count"><span id="loaderCount">000</span> % · Abriendo persianas…</p>
+  </div>
+  <div class="loader__panels" aria-hidden="true"><div class="loader__panel"></div><div class="loader__panel"></div><div class="loader__panel"></div><div class="loader__panel"></div><div class="loader__panel"></div><div class="loader__panel"></div><div class="loader__panel"></div><div class="loader__panel"></div></div>
+</div>
+
+<a class="skip" href="#manifiesto">Saltar al contenido</a>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="header__cap">
+    <a class="header__logo" href="#inicio" aria-label="Decorstyle, ir al inicio"><img src="assets/logo.png" alt="Decorstyle" width="60" height="40"></a>
+    <nav class="header__nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a><a href="#luz">Luz</a><a href="#mayoreo">Mayoreo</a><a href="#proceso">Proceso</a><a href="#cuidado">Cuidado</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn--sm btn--yellow header__cta" href="#contacto" data-wa="Hola Decorstyle, quiero mi cotización de persianas, cortinas o toldos."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg><span>Quiero mi cotización</span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#servicios" style="--i:0"><span>Servicios</span></a>
+    <a href="#luz" style="--i:1"><span>Luz</span></a>
+    <a href="#mayoreo" style="--i:2"><span>Mayoreo</span></a>
+    <a href="#proceso" style="--i:3"><span>Proceso</span></a>
+    <a href="#cuidado" style="--i:4"><span>Cuidado</span></a>
+    <a href="#contacto" style="--i:5"><span>Contacto</span></a>
+  </nav>
+  <a class="btn btn--yellow" href="#contacto" data-wa="Hola Decorstyle, quiero mi cotización."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero mi cotización</a>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero__bg">
+    <img src="https://images.unsplash.com/photo-1759328257280-28bdb3050be3?auto=format&fit=crop&w=2000&q=75" alt="Luz del sol atravesando cortinas translúcidas en una habitación luminosa" width="2000" height="1333" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__beams" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="blinds" aria-hidden="true">
+    <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i>
+  </div>
+  <canvas class="hero__dust" id="dust" aria-hidden="true"></canvas>
+
+  <div class="container hero__content">
+    <p class="chip"><span class="chip__dot"></span>Fábrica de persianas · Puebla</p>
+    <h1 id="h1" class="hero__title">
+      <span class="hl"><span class="hl__in">Fabricamos</span></span>
+      <span class="hl"><span class="hl__in">la <em class="luz">luz</em></span></span>
+      <span class="hl"><span class="hl__in">de tu espacio.</span></span>
+    </h1>
+    <p class="rolling" aria-label="A tu medida en persianas, cortinas y toldos">A tu medida en
+      <span class="rolling__win" aria-hidden="false"><span class="rolling__list"><b>Persianas</b><b aria-hidden="true">Cortinas</b><b aria-hidden="true">Toldos</b><b aria-hidden="true">Persianas</b></span></span>
+    </p>
+    <p class="hero__sub">Persianas, cortinas y toldos hechos a la medida en Puebla. Mayoreo y menudeo, más reparación, mantenimiento y lavado de persianas y tintorería de cortinas.</p>
+    <div class="hero__cta">
+      <a class="btn btn--yellow" href="#contacto" data-wa="Hola Decorstyle, quiero mi cotización de persianas, cortinas o toldos."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero mi cotización</a>
+      <a class="btn btn--ghost" href="#servicios">Mira lo que fabricamos <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <div class="scrollhint" aria-hidden="true"><i></i><span>Desliza</span></div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <div class="marquee__set"><span>Persianas</span><span>✦</span><span>Cortinas</span><span>✦</span><span>Toldos</span><span>✦</span><span>Mayoreo</span><span>✦</span><span>Menudeo</span><span>✦</span><span>Reparación</span><span>✦</span><span>Lavado de persianas</span><span>✦</span><span>Tintorería de cortinas</span><span>✦</span></div>
+      <div class="marquee__set"><span>Persianas</span><span>✦</span><span>Cortinas</span><span>✦</span><span>Toldos</span><span>✦</span><span>Mayoreo</span><span>✦</span><span>Menudeo</span><span>✦</span><span>Reparación</span><span>✦</span><span>Lavado de persianas</span><span>✦</span><span>Tintorería de cortinas</span><span>✦</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 01 MANIFIESTO -->
+<section class="manifesto" id="manifiesto" aria-labelledby="t-manifiesto">
+  <div class="container">
+    <p class="label" data-reveal>01 — Manifiesto</p>
+    <h2 id="t-manifiesto" class="manifesto__text" data-scrub>Una ventana no es un hueco en la pared. Es la forma en que tu espacio respira, se ve y se siente. En Decorstyle la fabricamos <mark>a la medida</mark>: persianas, cortinas y toldos hechos en <mark>Puebla</mark> para que <mark>la luz</mark> entre justo como la quieres.</h2>
+    <p class="manifesto__foot" data-reveal><a class="link-arrow" href="#servicios" data-wa="Hola Decorstyle, quiero conocer lo que fabrican.">Quiero conocer lo que fabrican <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<!-- 02 SERVICIOS -->
+<section class="services" id="servicios" aria-labelledby="t-servicios">
+  <div class="container services__head">
+    <p class="label" data-reveal>02 — Lo que fabricamos</p>
+    <h2 id="t-servicios" class="split">Tres formas de domar la luz.</h2>
+  </div>
+  <div class="pin" id="pin">
+    <div class="sticky">
+      <div class="track" id="track">
+        <article class="panel">
+          <span class="panel__num" aria-hidden="true">01</span>
+          <div class="panel__img"><img src="https://images.unsplash.com/photo-1527030126234-095ace44080f?auto=format&fit=crop&w=1200&q=75" alt="Persiana enrollable filtrando la luz en una ventana" width="1200" height="800" loading="lazy" style="object-position:50% 50%"></div>
+          <div class="panel__body">
+            <p class="label">Persianas</p>
+            <h3>Control total, línea por línea.</h3>
+            <p>Fabricamos persianas a la medida de cada ventana: filtran, regulan o bloquean la luz con un acabado limpio que se ve tan bien como funciona.</p>
+            <ul class="ticks"><li>Medidas exactas, sin ajustes forzados</li><li>Para casa, oficina y comercio</li><li>Con reparación, mantenimiento y lavado</li></ul>
+            <a class="btn btn--dark" href="#contacto" data-wa="Hola Decorstyle, quiero mis persianas a la medida."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero mis persianas</a>
+          </div>
+        </article>
+        <article class="panel">
+          <span class="panel__num" aria-hidden="true">02</span>
+          <div class="panel__img"><img src="https://images.unsplash.com/photo-1757382603619-7682803cfc5d?auto=format&fit=crop&w=1200&q=75" alt="Cortinas de tela con caída suave en una sala" width="1200" height="800" loading="lazy" style="object-position:50% 40%"></div>
+          <div class="panel__body">
+            <p class="label">Cortinas</p>
+            <h3>Caída, textura y carácter.</h3>
+            <p>Cortinas que visten el espacio: tela, caída y color elegidos contigo para que cada ambiente tenga personalidad.</p>
+            <ul class="ticks"><li>Confeccionadas a tu medida</li><li>Combínalas con persianas para un look completo</li><li>Tintorería de cortinas para que duren más</li></ul>
+            <a class="btn btn--dark" href="#contacto" data-wa="Hola Decorstyle, quiero mis cortinas a la medida."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero mis cortinas</a>
+          </div>
+        </article>
+        <article class="panel">
+          <span class="panel__num" aria-hidden="true">03</span>
+          <div class="panel__img"><img src="https://images.unsplash.com/photo-1782934056125-2f10630b9033?auto=format&fit=crop&w=1200&q=75" alt="Toldo tipo vela amarilla dando sombra en una terraza" width="1200" height="800" loading="lazy" style="object-position:50% 50%"></div>
+          <div class="panel__body">
+            <p class="label">Toldos</p>
+            <h3>Sombra con presencia.</h3>
+            <p>Toldos para terrazas, patios y negocios: sombra que se disfruta y una fachada con identidad.</p>
+            <ul class="ticks"><li>Terrazas, patios y locales</li><li>Diseño y color a tu estilo</li><li>Fabricación propia</li></ul>
+            <a class="btn btn--dark" href="#contacto" data-wa="Hola Decorstyle, quiero mi toldo a la medida."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero mi toldo</a>
+          </div>
+        </article>
+        <article class="panel panel--end">
+          <h3>¿Tienes otra idea? Cuéntanosla.</h3>
+          <a class="btn btn--dark" href="#contacto" data-wa="Hola Decorstyle, tengo otra idea y quiero platicarla con ustedes.">Clic aquí y platiquemos</a>
+        </article>
+      </div>
+      <div class="pin__meter" aria-hidden="true"><span class="pin__count"><b id="pinNow">01</b>/03</span><span class="pin__bar"><i id="pinBar"></i></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 VENTANA QUE SE ABRE -->
+<section class="expand" id="ventana" aria-labelledby="t-ventana">
+  <div class="expand__stage">
+    <div class="expand__media">
+      <img src="https://images.unsplash.com/photo-1785962019598-2c71b10357b9?auto=format&fit=crop&w=1600&q=75" alt="Sala luminosa de techos altos con grandes ventanales" width="1600" height="1067" loading="lazy" style="object-position:50% 60%">
+      <div class="expand__shade"></div>
+    </div>
+    <div class="expand__top"><p class="label label--light">03 — Mira el cambio</p><h2 id="t-ventana-top" class="expand__h">Mira cómo cambia un espacio.</h2></div>
+    <div class="expand__end container">
+      <h2 id="t-ventana">Cuando la luz está bien hecha, todo se ve mejor.</h2>
+      <ul class="chips" aria-label="Lo que fabricamos"><li>Persianas</li><li>Cortinas</li><li>Toldos</li></ul>
+      <a class="btn btn--yellow" href="#contacto" data-wa="Hola Decorstyle, estoy listo para cambiar mi espacio."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Estoy listo para cambiar mi espacio</a>
+    </div>
+  </div>
+</section>
+
+<!-- 04 SIMULADOR -->
+<section class="sim" id="luz" aria-labelledby="t-luz">
+  <div class="container sim__grid">
+    <div class="sim__window" id="simWin" data-reveal>
+      <div class="sim__frame">
+        <div class="sim__glow" id="simGlow"></div>
+        <img id="simImg" src="https://images.unsplash.com/photo-1759804053484-4619d8ca588f?auto=format&fit=crop&w=1200&q=75" alt="Sombras de palmera proyectadas sobre una persiana" width="1200" height="1500" loading="lazy" style="object-position:50% 40%">
+        <div class="sim__lamas" id="simLamas" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="sim__ctrl">
+      <p class="label" data-reveal>04 — Gradúa tu luz</p>
+      <h2 id="t-luz" class="split">Tú decides cuánta luz entra.</h2>
+      <p data-reveal>Mueve las lamas y siente la diferencia. Así de preciso es lo que fabricamos para tu ventana.</p>
+      <div class="sim__range" data-reveal>
+        <label for="simRange"><span>Cerrar</span><span aria-hidden="true">⟷</span><span>Abrir</span></label>
+        <input type="range" id="simRange" min="0" max="100" value="0" aria-label="Apertura de las lamas, de cerrada a abierta">
+      </div>
+      <div class="seg" role="group" aria-label="Tipo de luz" data-reveal>
+        <button type="button" data-mode="soft">Luz suave</button>
+        <button type="button" data-mode="filter">Luz filtrada</button>
+        <button type="button" data-mode="dark">Oscuridad total</button>
+      </div>
+      <a class="btn btn--dark" href="#contacto" data-wa="Hola Decorstyle, quiero esta luz en mi casa." data-reveal><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero esta luz en mi casa</a>
+    </div>
+  </div>
+</section>
+
+<!-- 05 MAYOREO / MENUDEO -->
+<section class="mayoreo" id="mayoreo" aria-labelledby="t-mayoreo">
+  <div class="mayoreo__lines" aria-hidden="true"></div>
+  <div class="container">
+    <p class="label label--light" data-reveal>05 — Menudeo y mayoreo</p>
+    <h2 id="t-mayoreo" class="split">Una ventana o mil: fabricamos a tu escala.</h2>
+    <div class="switch" role="tablist" aria-label="Tipo de compra" data-reveal>
+      <span class="switch__thumb" aria-hidden="true"></span>
+      <button role="tab" id="tab-menudeo" aria-selected="true" aria-controls="pn-menudeo" type="button">Menudeo</button>
+      <button role="tab" id="tab-mayoreo" aria-selected="false" aria-controls="pn-mayoreo" type="button" tabindex="-1">Mayoreo</button>
+    </div>
+    <div class="mayoreo__stage">
+      <div class="bigword" aria-hidden="true"><span class="is-active">Menudeo</span><span>Mayoreo</span></div>
+      <div class="mpanels">
+        <div class="mpanel is-active" id="pn-menudeo" role="tabpanel" aria-labelledby="tab-menudeo">
+          <h3>Para tu casa, oficina o local</h3>
+          <p>Dinos qué ventanas quieres vestir y te orientamos. Fabricación a tu medida, atención directa y trato de tú a tú.</p>
+          <ul class="ticks ticks--light"><li>Una ventana o toda la casa</li><li>Persianas, cortinas y toldos</li><li>Orientación para elegir</li></ul>
+          <a class="btn btn--yellow" href="#contacto" data-wa="Hola Decorstyle, quiero cotizar mi ventana."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero cotizar mi ventana</a>
+        </div>
+        <div class="mpanel" id="pn-mayoreo" role="tabpanel" aria-labelledby="tab-mayoreo">
+          <h3>Para decoradores, constructoras y revendedores</h3>
+          <p>Surte tus proyectos con una fábrica que entiende de volumen: producción constante y atención directa para que tus obras no se detengan.</p>
+          <ul class="ticks ticks--light"><li>Precio de fábrica</li><li>Pedidos recurrentes</li><li>Persianas, cortinas y toldos</li></ul>
+          <a class="btn btn--yellow" href="#contacto" data-wa="Hola Decorstyle, estoy listo para surtir mi proyecto por mayoreo."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Estoy listo para surtir mi proyecto</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PROCESO -->
+<section class="process" id="proceso" aria-labelledby="t-proceso">
+  <div class="container">
+    <p class="label" data-reveal>06 — Cómo trabajamos</p>
+    <h2 id="t-proceso" class="split">De la tela a tu ventana en 4 pasos.</h2>
+    <div class="process__grid">
+      <div class="process__frame" aria-hidden="true">
+        <div class="process__imgs" id="procImgs">
+          <img class="is-active" src="https://images.unsplash.com/photo-1578353022142-09264fd64295?auto=format&fit=crop&w=1200&q=75" alt="" width="1200" height="1500" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1757382546725-8d22975962b4?auto=format&fit=crop&w=1200&q=75" alt="" width="1200" height="1500" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1745847655362-fc86d76584b2?auto=format&fit=crop&w=1200&q=75" alt="" width="1200" height="1500" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1758974775331-c5400bbef625?auto=format&fit=crop&w=1200&q=75" alt="" width="1200" height="1500" loading="lazy">
+        </div>
+      </div>
+      <ol class="steps" id="steps">
+        <span class="steps__line" aria-hidden="true"><i id="stepsFill"></i></span>
+        <li class="step is-active">
+          <span class="step__n" aria-hidden="true">01</span>
+          <img class="step__img" src="https://images.unsplash.com/photo-1578353022142-09264fd64295?auto=format&fit=crop&w=1000&q=75" alt="Hilos de colores y tijeras sobre una mesa de costura" width="1000" height="625" loading="lazy">
+          <h3>Platícanos tu espacio</h3>
+          <p>Escríbenos por WhatsApp con fotos y medidas, o cuéntanos qué necesitas. Sin trámites eternos.</p>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true">02</span>
+          <img class="step__img" src="https://images.unsplash.com/photo-1757382546725-8d22975962b4?auto=format&fit=crop&w=1000&q=75" alt="Sala con cortinas blancas" width="1000" height="625" loading="lazy">
+          <h3>Elige estilo y material</h3>
+          <p>Te orientamos entre persianas, cortinas o toldos, telas y colores.</p>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true">03</span>
+          <img class="step__img" src="https://images.unsplash.com/photo-1745847655362-fc86d76584b2?auto=format&fit=crop&w=1000&q=75" alt="Máquina de coser confeccionando tela" width="1000" height="625" loading="lazy">
+          <h3>Fabricamos a tu medida</h3>
+          <p>Tu pedido se confecciona en nuestro taller de Puebla, pieza por pieza.</p>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true">04</span>
+          <img class="step__img" src="https://images.unsplash.com/photo-1758974775331-c5400bbef625?auto=format&fit=crop&w=1000&q=75" alt="Luz entrando por una ventana y cayendo sobre el piso" width="1000" height="625" loading="lazy">
+          <h3>Estrena tu luz</h3>
+          <p>Recibe tu pedido y disfruta el cambio. Cuando lo necesite, aquí lo reparamos, mantenemos o lavamos.</p>
+        </li>
+      </ol>
+    </div>
+    <p class="center" data-reveal><a class="btn btn--dark" href="#contacto" data-wa="Hola Decorstyle, quiero empezar con el paso 1: les cuento mi espacio."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero empezar con el paso 1</a></p>
+  </div>
+</section>
+
+<!-- 07 CUIDADO -->
+<section class="care" id="cuidado" aria-labelledby="t-cuidado">
+  <div class="container">
+    <p class="label label--light" data-reveal>07 — Cuidamos lo que ya tienes</p>
+    <h2 id="t-cuidado" class="split">Lo que ya tienes también merece lucir como nuevo.</h2>
+    <figure class="compare" id="compare" data-reveal>
+      <div class="compare__layer compare__after"><img src="https://images.unsplash.com/photo-1587812226208-37081e8c0ede?auto=format&fit=crop&w=1600&q=75" alt="Persiana blanca limpia, después del lavado" width="1600" height="900" loading="lazy"></div>
+      <div class="compare__layer compare__before"><img src="https://images.unsplash.com/photo-1587812226208-37081e8c0ede?auto=format&fit=crop&w=1600&q=75" alt="Persiana con desgaste y polvo, antes del lavado" width="1600" height="900" loading="lazy"><i class="grain"></i></div>
+      <span class="compare__tag compare__tag--a">Antes</span><span class="compare__tag compare__tag--b">Después</span>
+      <span class="compare__line" aria-hidden="true"><b></b></span>
+      <input type="range" id="cmpRange" min="0" max="100" value="25" aria-label="Comparar antes y después del lavado de persianas">
+      <figcaption>Imagen ilustrativa</figcaption>
+    </figure>
+    <ul class="care__grid">
+      <li data-reveal><article class="card spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14.7 6.3a4 4 0 0 0 5 5L10 21a2.1 2.1 0 0 1-3-3z"/><path pathLength="1" d="M14.7 6.3 12 9"/></svg><h3>Reparación de persianas</h3><p>Lamas, cuerdas y mecanismos de vuelta a la vida.</p></article></li>
+      <li data-reveal style="--d:.08s"><article class="card spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="3"/><path pathLength="1" d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg><h3>Mantenimiento</h3><p>Revisión a tiempo para que no te falle cuando más la usas.</p></article></li>
+      <li data-reveal style="--d:.16s"><article class="card spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path pathLength="1" d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg><h3>Lavado de persianas</h3><p>Quitamos polvo y años de uso, lama por lama.</p></article></li>
+      <li data-reveal style="--d:.24s"><article class="card spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 8a2.5 2.5 0 1 0-2.5-2.5M12 8v2L3 17h18l-9-7"/></svg><h3>Tintorería de cortinas</h3><p>Limpieza cuidadosa para que tus cortinas duren más.</p></article></li>
+    </ul>
+    <p class="center" data-reveal><a class="btn btn--yellow" href="#contacto" data-wa="Hola Decorstyle, quiero que mis persianas queden como nuevas."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Quiero que mis persianas queden como nuevas</a></p>
+  </div>
+</section>
+
+<!-- 08 AMBIENTES -->
+<section class="rooms" id="ambientes" aria-labelledby="t-ambientes">
+  <div class="container">
+    <p class="label" data-reveal>08 — Ambientes</p>
+    <h2 id="t-ambientes" class="split">Un look para cada espacio.</h2>
+    <div class="bento">
+      <figure class="bento__i b-sala" data-reveal-mask><div class="bento__mask"><img data-speed="0.06" src="https://images.unsplash.com/photo-1757382546725-8d22975962b4?auto=format&fit=crop&w=1200&q=75" alt="Sala con cortinas blancas y luz natural" width="1200" height="800" loading="lazy"></div><figcaption class="tag">Sala</figcaption></figure>
+      <figure class="bento__i b-rec" data-reveal-mask><div class="bento__mask"><img data-speed="0.1" src="https://images.unsplash.com/photo-1778731525567-a65ec40a4bb5?auto=format&fit=crop&w=1200&q=75" alt="Recámara con ventana vestida con persianas" width="1200" height="1200" loading="lazy"></div><figcaption class="tag">Recámara</figcaption></figure>
+      <figure class="bento__i b-ofi" data-reveal-mask><div class="bento__mask"><img data-speed="0.05" src="https://images.unsplash.com/photo-1758315417320-a8bbed64d29b?auto=format&fit=crop&w=1200&q=75" alt="Oficina moderna con persianas en las ventanas" width="1200" height="800" loading="lazy"></div><figcaption class="tag">Oficina</figcaption></figure>
+      <figure class="bento__i b-ter" data-reveal-mask><div class="bento__mask"><img data-speed="0.12" src="https://images.unsplash.com/photo-1769732169077-687934bea26c?auto=format&fit=crop&w=1200&q=75" alt="Terraza con sombra de toldo" width="1200" height="800" loading="lazy"></div><figcaption class="tag">Terraza</figcaption></figure>
+      <figure class="bento__i b-com" data-reveal-mask><div class="bento__mask"><img data-speed="0.08" src="https://images.unsplash.com/photo-1741971282313-fb25835b1d24?auto=format&fit=crop&w=1200&q=75" alt="Local comercial con fachada y ventanas cubiertas" width="1200" height="800" loading="lazy"></div><figcaption class="tag">Comercio</figcaption></figure>
+      <figure class="bento__i b-des" data-reveal-mask><div class="bento__mask"><img data-speed="0.07" src="https://images.unsplash.com/photo-1759328257280-28bdb3050be3?auto=format&fit=crop&w=1200&q=75" alt="Cuarto de descanso con luz suave entre cortinas" width="1200" height="800" loading="lazy"></div><figcaption class="tag">Descanso</figcaption></figure>
+    </div>
+    <p class="center" data-reveal><a class="btn btn--dark" href="#contacto" data-wa="Hola Decorstyle, quiero contarles mi espacio."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Cuéntanos tu espacio</a></p>
+  </div>
+</section>
+
+<!-- 09 POR QUÉ -->
+<section class="why" id="porque" aria-labelledby="t-porque">
+  <svg class="why__ring" viewBox="-100 -100 200 200" aria-hidden="true"><g stroke="#FFE600" stroke-width=".6" fill="none"><circle r="96"/><circle r="60"/></g><g stroke="#FFE600" stroke-width="2" id="ringLamas"></g></svg>
+  <div class="container">
+    <p class="label label--light" data-reveal>09 — Por qué Decorstyle</p>
+    <h2 id="t-porque" class="split">Por qué las ventanas bonitas empiezan aquí.</h2>
+    <ul class="why__grid">
+      <li data-reveal><article class="card card--dark spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 17 17 3l4 4L7 21z"/><path pathLength="1" d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg><h3>Hecho a tu medida</h3><p>Cada pieza se confecciona para tu ventana, no al revés.</p></article></li>
+      <li data-reveal style="--d:.08s"><article class="card card--dark spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 21V10l6 4V10l6 4V6h6v15z"/></svg><h3>Fábrica en Puebla</h3><p>Fabricamos aquí, en nuestro taller, pieza por pieza.</p></article></li>
+      <li data-reveal style="--d:.16s"><article class="card card--dark spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 3 3 8l9 5 9-5z"/><path pathLength="1" d="M3 13l9 5 9-5"/></svg><h3>Un solo proveedor</h3><p>Fabricamos, reparamos y lavamos. Todo en el mismo lugar.</p></article></li>
+      <li data-reveal><article class="card card--dark spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path pathLength="1" d="M3 8l9 5 9-5M12 13v8"/></svg><h3>Mayoreo y menudeo</h3><p>Desde una ventana hasta el proyecto completo.</p></article></li>
+      <li data-reveal style="--d:.08s"><article class="card card--dark spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M4 5h16v11H9l-5 4z"/></svg><h3>Trato directo por WhatsApp</h3><p>Hablas con nosotros, sin intermediarios ni vueltas.</p></article></li>
+      <li data-reveal style="--d:.16s"><article class="card card--dark spot tilt"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg><h3>Cuidamos lo que ya tienes</h3><p>Reparación, mantenimiento y lavado para que todo dure más.</p></article></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 10 FAQ -->
+<section class="faq" id="faq" aria-labelledby="t-faq">
+  <div class="container faq__wrap">
+    <div>
+      <p class="label" data-reveal>10 — Preguntas frecuentes</p>
+      <h2 id="t-faq" class="split">Lo que todos nos preguntan.</h2>
+      <p class="faq__cta" data-reveal><a class="btn btn--dark" href="#contacto" data-wa="Hola Decorstyle, tengo una duda."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>¿Más dudas? Clic aquí y escríbenos</a></p>
+    </div>
+    <div class="faq__list" data-reveal>
+      <details name="faq"><summary>¿Fabrican a la medida?<i aria-hidden="true"></i></summary><div class="faq__a"><p>Sí, fabricamos persianas, cortinas y toldos a la medida de tu espacio.</p></div></details>
+      <details name="faq"><summary>¿Venden por mayoreo?<i aria-hidden="true"></i></summary><div class="faq__a"><p>Sí, vendemos por mayoreo y por menudeo.</p></div></details>
+      <details name="faq"><summary>¿Reparan mis persianas?<i aria-hidden="true"></i></summary><div class="faq__a"><p>Sí: ofrecemos reparación, mantenimiento y lavado de persianas.</p></div></details>
+      <details name="faq"><summary>¿Lavan cortinas?<i aria-hidden="true"></i></summary><div class="faq__a"><p>Contamos con tintorería de cortinas.</p></div></details>
+      <details name="faq"><summary>¿Cómo pido mi cotización?<i aria-hidden="true"></i></summary><div class="faq__a"><p>Por WhatsApp o con el formulario de esta página; dinos qué necesitas y tus medidas.</p></div></details>
+      <details name="faq"><summary>¿Dónde están?<i aria-hidden="true"></i></summary><div class="faq__a"><p>Somos de Puebla; escríbenos y te damos la ubicación.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 11 SKYLINE + CONTACTO -->
+<section class="contact" id="contacto" aria-labelledby="t-contacto">
+  <svg class="sky" id="sky" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <path class="sky__stroke" id="skyStroke" d="M0 220V176H48V152H96V180H140V132H176V112H188V86L192 70L196 86V112H208V132H240V168H280V120H300V60L310 20L320 60V120H340V150H410Q440 96 470 150H520V128H548V60L558 22L568 60V128H596V170H660V190H780V170H820V140H870V104H882V76L888 54L894 76V104H906V140H950V176H1000V150H1050V182H1110V160H1150V190H1200V220Z" fill="none" stroke="#0B0B0C" stroke-width="2"/>
+    <path class="sky__fill" d="M0 220V176H48V152H96V180H140V132H176V112H188V86L192 70L196 86V112H208V132H240V168H280V120H300V60L310 20L320 60V120H340V150H410Q440 96 470 150H520V128H548V60L558 22L568 60V128H596V170H660V190H780V170H820V140H870V104H882V76L888 54L894 76V104H906V140H950V176H1000V150H1050V182H1110V160H1150V190H1200V220Z" fill="#0B0B0C"/>
+    <g class="sky__win" fill="#FFE600">
+      <rect x="60" y="164" width="6" height="8" style="--w:0"/><rect x="74" y="164" width="6" height="8" style="--w:3"/><rect x="148" y="146" width="6" height="9" style="--w:1"/><rect x="160" y="146" width="6" height="9" style="--w:5"/><rect x="148" y="166" width="6" height="9" style="--w:4"/>
+      <rect x="305" y="90" width="5" height="9" style="--w:2"/><rect x="305" y="110" width="5" height="9" style="--w:6"/><rect x="553" y="90" width="5" height="9" style="--w:7"/><rect x="553" y="110" width="5" height="9" style="--w:1"/>
+      <rect x="830" y="156" width="6" height="9" style="--w:5"/><rect x="848" y="156" width="6" height="9" style="--w:2"/><rect x="886" y="112" width="5" height="9" style="--w:3"/><rect x="886" y="132" width="5" height="9" style="--w:0"/>
+      <rect x="960" y="186" width="6" height="8" style="--w:6"/><rect x="976" y="186" width="6" height="8" style="--w:4"/><rect x="1060" y="192" width="6" height="8" style="--w:7"/><rect x="1080" y="192" width="6" height="8" style="--w:2"/><rect x="1125" y="172" width="6" height="8" style="--w:1"/>
+    </g>
+    <rect x="715" y="176" width="10" height="44" fill="#0B0B0C"/>
+    <g class="sky__star" id="skyStar">
+      <circle cx="720" cy="120" r="56" fill="none" stroke="#0B0B0C" stroke-width="5"/>
+      <circle cx="720" cy="120" r="30" fill="none" stroke="#0B0B0C" stroke-width="2"/>
+      <g stroke="#0B0B0C" stroke-width="3" id="skySpokes"></g>
+      <circle cx="720" cy="120" r="6" fill="#0B0B0C"/>
+    </g>
+  </svg>
+
+  <div class="container contact__top">
+    <p class="kicker" data-reveal>Puebla entra por tu ventana</p>
+    <h2 id="t-contacto" class="split">Estoy listo para mi cotización.</h2>
+    <p data-reveal>Cuéntanos qué necesitas y te respondemos por WhatsApp.</p>
+  </div>
+
+  <div class="container">
+    <div class="contact__card">
+      <div class="contact__info" data-reveal>
+        <h3>Platiquemos de tu ventana</h3>
+        <p>Dinos qué quieres vestir y tus medidas aproximadas. Nosotros te orientamos.</p>
+        <a class="btn btn--yellow" href="#contacto" data-wa="Hola Decorstyle, quiero cotizar."><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Escribir directo por WhatsApp</a>
+        <p class="contact__tel">Llámanos: <a href="tel:+522223548198">222 354 8198</a></p>
+        <p class="contact__loc">Puebla, México</p>
+      </div>
+      <form class="form" id="form" novalidate data-reveal>
+        <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required placeholder="¿Cómo te llamas?"><small class="err" id="err-nombre" role="alert"></small></div>
+        <div class="field"><label for="f-interes">¿Qué necesitas?</label>
+          <select id="f-interes" name="interes">
+            <option>Persianas</option><option>Cortinas</option><option>Toldos</option><option>Mayoreo</option><option>Reparación, mantenimiento o lavado de persianas</option><option>Tintorería de cortinas</option>
+          </select></div>
+        <div class="field"><label for="f-detalle">Medidas o detalles</label><textarea id="f-detalle" name="detalle" rows="4" placeholder="Ej. 2 ventanas de 1.5 × 1.2 m en sala"></textarea></div>
+        <button class="btn btn--yellow btn--block" type="submit" id="formBtn"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Estoy listo, enviar mi cotización</button>
+        <p class="form__note">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand"><a class="footer__logo" href="#inicio" aria-label="Decorstyle, volver arriba"><img src="assets/logo.png" alt="Decorstyle, fábrica de persianas" width="200" height="134" loading="lazy"></a></div>
+    <nav aria-label="Navegación del pie"><h3>Navegación</h3><ul><li><a href="#servicios">Servicios</a></li><li><a href="#luz">Simulador de luz</a></li><li><a href="#mayoreo">Mayoreo y menudeo</a></li><li><a href="#proceso">Proceso</a></li><li><a href="#cuidado">Cuidado</a></li><li><a href="#faq">Preguntas</a></li><li><a href="#contacto">Contacto</a></li></ul></nav>
+    <div><h3>Servicios</h3><ul><li>Fabricación de persianas</li><li>Fabricación de cortinas</li><li>Fabricación de toldos</li><li>Venta al mayoreo</li><li>Venta al menudeo</li><li>Reparación de persianas</li><li>Mantenimiento de persianas</li><li>Lavado de persianas</li><li>Tintorería de cortinas</li></ul></div>
+    <div><h3>Contacto</h3><ul><li><a href="tel:+522223548198">222 354 8198</a></li><li><a href="#contacto" data-wa="Hola Decorstyle, quiero información.">WhatsApp</a></li><li>Puebla, México</li></ul></div>
+  </div>
+  <p class="footer__word" aria-hidden="true">DECORSTYLE</p>
+  <p class="footer__legal">© 2026 Decorstyle · Fábrica de persianas en Puebla</p>
+</footer>
+
+<!-- WhatsApp flotante -->
+<div class="wa" id="waFloat">
+  <span class="wa__bubble" id="waBubble">¿Platicamos? Cotiza por WhatsApp</span>
+  <a class="wa__btn" href="#contacto" data-wa="Hola Decorstyle, quiero cotizar." aria-label="Cotiza por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+
+</body>
+</html>
